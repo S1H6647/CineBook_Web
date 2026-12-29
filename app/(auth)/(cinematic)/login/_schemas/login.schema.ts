@@ -1,6 +1,6 @@
 import { Transform } from "class-transformer";
 import { IsEmail, IsString, MinLength } from "class-validator";
-import { normalizeEmail } from "../../_schemas/transforms";
+import { normalizeEmail } from "../../../_schemas/transforms";
 
 export class LoginSchema {
   @Transform(normalizeEmail)

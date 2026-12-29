@@ -8,8 +8,8 @@ import {
   MaxLength,
   MinLength,
 } from "class-validator";
-import { IsEqualTo } from "../../_schemas/is-equal-to";
-import { normalizeEmail, trimString } from "../../_schemas/transforms";
+import { IsEqualTo } from "../../../_schemas/is-equal-to";
+import { normalizeEmail, trimString } from "../../../_schemas/transforms";
 
 export class RegisterSchema {
   @Transform(trimString)
