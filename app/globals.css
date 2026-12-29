@@ -19,6 +19,9 @@
   --color-warning: #f5a524;
   --color-danger: #ff5a5f;
   --color-info: #818cf8;
+  --color-seat-available: #a51021;
+  --color-seat-selected: #55d9f5;
+  --color-seat-booked: #302825;
   --font-sans: var(--font-poppins);
 }
 

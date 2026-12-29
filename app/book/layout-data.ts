@@ -17,6 +17,6 @@ export type Seat = (typeof seats)[number];
 export const taken = (s: Seat, seed: number) =>
   ![0, 68, 95].includes(s.i) &&
   (s.i * 37 + seed * 19 + Math.floor(s.i / 12) * 7) % 101 < 22;
-export const colors = { Free: "#A51021", Taken: "#302825", Yours: "#FF801C" };
+export const colors = { Free: "#A51021", Taken: "#302825", Yours: "#55D9F5" };
 export type Status = keyof typeof colors;
 export const screen = { width: 8.6, height: 3.7, y: 3.6 };

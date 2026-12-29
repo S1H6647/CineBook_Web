@@ -189,12 +189,12 @@ export default function Booking({ show }: { show: Show }) {
             </button>
           )}
         </div>
-        <div className="flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-white/15 bg-[#100e11]/90 px-4 py-3 backdrop-blur-md sm:px-6">
+        <div className="flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-line bg-surface/90 px-4 py-3 backdrop-blur-md sm:px-6">
           <div aria-live="polite">
             <h2 className="text-[16px] text-ink font-medium">
               {active?.label ?? "Pick your seat"}
             </h2>
-            <p className="text-stone-300">
+            <p className="text-muted">
               {seat
                 ? (map ? "Selected seat" : "Your view of the screen") +
                   " · " +
