@@ -28,9 +28,9 @@ export function LoginForm() {
   });
 
   const onSubmit = handleSubmit(async (data) => {
-    // Demo mode: any valid credentials sign in locally, then continue to booking.
+    // Demo mode: any valid credentials sign in locally, then continue to discovery.
     setDemoUser(data.email);
-    router.push("/book/the-batman");
+    router.push("/");
   });
 
   function fillDemo() {
@@ -95,7 +95,7 @@ export function LoginForm() {
       </div>
 
       <Link
-        href="/book/the-batman"
+        href="/"
         className={`mt-4 inline-flex h-[52px] w-full items-center justify-center rounded-xl border border-white/[0.16] bg-white/[0.02] px-5 text-[16px] font-medium text-[#F5F7FA] transition-[border-color,background-color] duration-200 hover:border-white/30 hover:bg-white/[0.05] ${authFocusRing}`}
       >
         Continue as guest

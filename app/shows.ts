@@ -28,11 +28,18 @@ export const movies = [
     meta: "Adventure · 2026",
   },
 ];
+const date = "12 Jan 2027";
+// Nepal venues use Asia/Kathmandu (UTC+05:45, no DST).
+const dateISO = "2027-01-12";
+const timeZone = "Asia/Kathmandu";
 export const shows = movies.map((m, i) => ({
   ...m,
   venue: "CineBook Kathmandu",
   hall: "Hall 2",
-  date: "12 Jan 2027",
+  date,
+  dateISO,
+  timeZone,
+  startsAt: `${dateISO}T${m.time}:00+05:45`,
   price: 500 + i * 50,
   seed: i,
 }));

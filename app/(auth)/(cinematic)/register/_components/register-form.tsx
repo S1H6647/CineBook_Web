@@ -26,7 +26,7 @@ export function RegisterForm() {
   const onSubmit = handleSubmit(async (data) => {
     // Demo mode: account is stored locally and the user is sent to booking.
     setDemoUser(data.email);
-    router.push("/book/the-batman");
+    router.push("/");
   });
 
   return (
