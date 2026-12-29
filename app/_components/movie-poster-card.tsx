@@ -28,7 +28,7 @@ export function MoviePosterCard({
   return (
     <Link
       href={href}
-      className={`group block overflow-hidden rounded-lg border border-line bg-surface will-change-transform transition-[transform,border-color,box-shadow] duration-300 ${ease} focus-visible:outline-none motion-reduce:transition-none ${lift} ${highlightBorder ? border : ""} ${glow}`}
+      className={`group block overflow-hidden rounded-lg border border-line bg-surface will-change-transform delay-0 transition-[transform,border-color,box-shadow] duration-300 ${ease} focus-visible:outline-none hover:delay-200 focus-visible:delay-200 motion-reduce:transition-none ${lift} ${highlightBorder ? border : ""} ${glow}`}
     >
       <div className="relative aspect-[2/3] overflow-hidden bg-elevated">
         <Image
@@ -37,12 +37,12 @@ export function MoviePosterCard({
           fill
           priority={priority}
           sizes="(min-width: 1024px) 25vw, 50vw"
-          className={`object-cover will-change-transform transition-transform duration-500 ${ease} group-hover:scale-[1.03] group-focus-visible:scale-[1.03] motion-reduce:transition-none motion-reduce:group-hover:scale-100 motion-reduce:group-focus-visible:scale-100`}
+          className={`object-cover will-change-transform delay-0 transition-transform duration-500 ${ease} group-hover:scale-[1.03] group-hover:delay-200 group-focus-visible:scale-[1.03] group-focus-visible:delay-200 motion-reduce:transition-none motion-reduce:group-hover:scale-100 motion-reduce:group-focus-visible:scale-100`}
         />
       </div>
       <div className="space-y-1 p-3">
         <h3
-          className={`text-base font-medium leading-[22px] text-ink transition-colors duration-300 ${ease} group-hover:text-accent group-focus-visible:text-accent`}
+          className={`text-base font-medium leading-[22px] text-ink delay-0 transition-colors duration-300 ${ease} group-hover:text-accent group-hover:delay-200 group-focus-visible:text-accent group-focus-visible:delay-200`}
         >
           {title}
         </h3>
