@@ -55,6 +55,7 @@ export function AuthShell({
                   title={poster.title}
                   posterSrc={poster.posterSrc}
                   meta={poster.meta}
+                  highlightBorder={false}
                 />
               </div>
             ))}

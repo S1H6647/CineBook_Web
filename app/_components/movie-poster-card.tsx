@@ -7,6 +7,7 @@ type MoviePosterCardProps = {
   posterSrc: string;
   meta?: string;
   priority?: boolean;
+  highlightBorder?: boolean;
 };
 
 const ease = "ease-[cubic-bezier(0.4,0,0.2,1)]";
@@ -22,11 +23,12 @@ export function MoviePosterCard({
   posterSrc,
   meta,
   priority = false,
+  highlightBorder = true,
 }: MoviePosterCardProps) {
   return (
     <Link
       href={href}
-      className={`group block overflow-hidden rounded-lg border border-line bg-surface will-change-transform transition-[transform,border-color,box-shadow] duration-300 ${ease} focus-visible:outline-none motion-reduce:transition-none ${lift} ${border} ${glow}`}
+      className={`group block overflow-hidden rounded-lg border border-line bg-surface will-change-transform transition-[transform,border-color,box-shadow] duration-300 ${ease} focus-visible:outline-none motion-reduce:transition-none ${lift} ${highlightBorder ? border : ""} ${glow}`}
     >
       <div className="relative aspect-[2/3] overflow-hidden bg-elevated">
         <Image
