@@ -6,9 +6,9 @@ const poppins = localFont({
   variable: "--font-poppins",
   display: "swap",
   src: [
-    { path: "./fonts/Poppins-Light.ttf", weight: "300", style: "normal" },
-    { path: "./fonts/Poppins-Regular.ttf", weight: "400", style: "normal" },
-    { path: "./fonts/Poppins-Medium.ttf", weight: "500", style: "normal" },
+    { path: "../fonts/Poppins-Light.ttf", weight: "300", style: "normal" },
+    { path: "../fonts/Poppins-Regular.ttf", weight: "400", style: "normal" },
+    { path: "../fonts/Poppins-Medium.ttf", weight: "500", style: "normal" },
   ],
 });
 
