@@ -6,7 +6,7 @@ const posters = [
     title: "Turning Red",
     posterSrc: "/posters/turning-red.png",
     meta: "Animation · 2022",
-    wrapper: "-translate-x-24 -rotate-6",
+    wrapper: "-translate-x-28 -rotate-6",
   },
   {
     title: "The Batman",
@@ -18,7 +18,7 @@ const posters = [
     title: "Uncharted",
     posterSrc: "/posters/uncharted.png",
     meta: "Adventure · 2022",
-    wrapper: "translate-x-24 rotate-6",
+    wrapper: "translate-x-28 rotate-6",
   },
 ];
 
@@ -44,11 +44,11 @@ export function AuthShell({
         <AuthBrand />
 
         {showPosters && (
-          <div className="flex h-80 items-center justify-center">
+          <div className="flex h-96 items-center justify-center">
             {posters.map((poster) => (
               <div
                 key={poster.title}
-                className={`absolute w-40 transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] hover:z-20 hover:-translate-y-2 ${poster.wrapper}`}
+                className={`absolute w-48 ${poster.wrapper}`}
               >
                 <MoviePosterCard
                   href="/"
