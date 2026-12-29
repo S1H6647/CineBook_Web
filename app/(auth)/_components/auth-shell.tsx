@@ -3,21 +3,21 @@ import { AuthBrand } from "./auth-brand";
 
 const posters = [
   {
-    title: "Turning Red",
-    posterSrc: "/posters/turning-red.png",
-    meta: "Animation · 2022",
+    title: "The Batman",
+    posterSrc: "/posters/the-batman.jpg",
+    meta: "Action · 2022",
     wrapper: "-translate-x-28 -rotate-6",
   },
   {
-    title: "The Batman",
-    posterSrc: "/posters/the-batman.png",
-    meta: "Action · 2022",
+    title: "Interstellar",
+    posterSrc: "/posters/interstellar.jpg",
+    meta: "Sci-Fi · 2014",
     wrapper: "z-10 scale-110",
   },
   {
-    title: "Uncharted",
-    posterSrc: "/posters/uncharted.png",
-    meta: "Adventure · 2022",
+    title: "Paddington 2",
+    posterSrc: "/posters/paddington-2.jpg",
+    meta: "Comedy · 2017",
     wrapper: "translate-x-28 rotate-6",
   },
 ];
@@ -46,10 +46,7 @@ export function AuthShell({
         {showPosters && (
           <div className="flex h-96 items-center justify-center">
             {posters.map((poster) => (
-              <div
-                key={poster.title}
-                className={`absolute w-48 ${poster.wrapper}`}
-              >
+              <div key={poster.title} className={`absolute w-48 ${poster.wrapper}`}>
                 <MoviePosterCard
                   href="/"
                   title={poster.title}

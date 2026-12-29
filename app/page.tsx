@@ -4,23 +4,23 @@ import { MoviePosterCard } from "./_components/movie-poster-card";
 const movies = [
   {
     title: "The Batman",
-    posterSrc: "/posters/the-batman.png",
+    posterSrc: "/posters/the-batman.jpg",
     meta: "Action · 2022",
   },
   {
-    title: "Turning Red",
-    posterSrc: "/posters/turning-red.png",
-    meta: "Animation · 2022",
+    title: "Interstellar",
+    posterSrc: "/posters/interstellar.jpg",
+    meta: "Sci-Fi · 2014",
   },
   {
-    title: "Uncharted",
-    posterSrc: "/posters/uncharted.png",
-    meta: "Adventure · 2022",
+    title: "Paddington 2",
+    posterSrc: "/posters/paddington-2.jpg",
+    meta: "Comedy · 2017",
   },
   {
-    title: "Morbius",
-    posterSrc: "/posters/morbius.png",
-    meta: "Thriller · 2022",
+    title: "Ramayana: Part 1",
+    posterSrc: "/posters/ramayana-part-1.jpg",
+    meta: "Adventure · 2026",
   },
 ];
 
