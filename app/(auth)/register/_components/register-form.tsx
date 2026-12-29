@@ -1,8 +1,10 @@
 "use client";
 
 import { classValidatorResolver } from "@hookform/resolvers/class-validator";
+import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { useForm } from "react-hook-form";
+import { setDemoUser } from "../../../_lib/demo-session";
 import { AuthButton } from "../../_components/auth-button";
 import { FormStatus } from "../../_components/form-status";
 import { PasswordField } from "../../_components/password-field";
@@ -12,6 +14,7 @@ import { RegisterSchema } from "../_schemas/register.schema";
 const resolver = classValidatorResolver(RegisterSchema);
 
 export function RegisterForm() {
+  const router = useRouter();
   const [status, setStatus] = useState<string | null>(null);
   const {
     register,
@@ -23,9 +26,10 @@ export function RegisterForm() {
   });
 
   const onSubmit = handleSubmit(async (data) => {
-    // TODO: replace with the register API call. `data` is already trimmed/lowercased.
-    console.log("register", data);
+    // Demo mode: account is stored locally and the user is sent to booking.
+    setDemoUser(data.email);
     setStatus("Account created");
+    router.push("/book/the-batman");
   });
 
   return (

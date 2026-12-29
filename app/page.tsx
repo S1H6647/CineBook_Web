@@ -1,28 +1,6 @@
 import Link from "next/link";
 import { MoviePosterCard } from "./_components/movie-poster-card";
-
-const movies = [
-  {
-    title: "The Batman",
-    posterSrc: "/posters/the-batman.jpg",
-    meta: "Action · 2022",
-  },
-  {
-    title: "Interstellar",
-    posterSrc: "/posters/interstellar.jpg",
-    meta: "Sci-Fi · 2014",
-  },
-  {
-    title: "Paddington 2",
-    posterSrc: "/posters/paddington-2.jpg",
-    meta: "Comedy · 2017",
-  },
-  {
-    title: "Ramayana: Part 1",
-    posterSrc: "/posters/ramayana-part-1.jpg",
-    meta: "Adventure · 2026",
-  },
-];
+import { shows } from "./shows";
 
 export default function Home() {
   return (
@@ -46,13 +24,13 @@ export default function Home() {
         </div>
 
         <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4 lg:gap-6">
-          {movies.map((movie, index) => (
+          {shows.map((show, index) => (
             <MoviePosterCard
-              key={movie.title}
-              href="/"
-              title={movie.title}
-              posterSrc={movie.posterSrc}
-              meta={movie.meta}
+              key={show.id}
+              href={`/book/${show.id}`}
+              title={show.title}
+              posterSrc={show.posterSrc}
+              meta={show.meta}
               priority={index < 2}
             />
           ))}

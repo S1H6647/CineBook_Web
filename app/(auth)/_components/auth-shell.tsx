@@ -6,18 +6,21 @@ const posters = [
     title: "The Batman",
     posterSrc: "/posters/the-batman.jpg",
     meta: "Action · 2022",
+    href: "/book/the-batman",
     wrapper: "-translate-x-28 -rotate-6",
   },
   {
     title: "Interstellar",
     posterSrc: "/posters/interstellar.jpg",
     meta: "Sci-Fi · 2014",
+    href: "/book/interstellar",
     wrapper: "z-10 scale-110",
   },
   {
     title: "Paddington 2",
     posterSrc: "/posters/paddington-2.jpg",
     meta: "Comedy · 2017",
+    href: "/book/paddington-2",
     wrapper: "translate-x-28 rotate-6",
   },
 ];
@@ -48,7 +51,7 @@ export function AuthShell({
             {posters.map((poster) => (
               <div key={poster.title} className={`absolute w-48 ${poster.wrapper}`}>
                 <MoviePosterCard
-                  href="/"
+                  href={poster.href}
                   title={poster.title}
                   posterSrc={poster.posterSrc}
                   meta={poster.meta}
